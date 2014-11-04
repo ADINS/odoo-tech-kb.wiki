@@ -1,4 +1,6 @@
 # Defaults
+***
+
 '''python
 _defaults = {
                 `'state': lambda *a:'draft',`
