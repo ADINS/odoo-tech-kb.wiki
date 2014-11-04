@@ -1,1 +1,2 @@
-Welcome to the odoo-tech-kb wiki!
+# Welcome to the odoo-tech-kb wiki!
+
