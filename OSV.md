@@ -8,3 +8,4 @@ _defaults = {
                 `'letter_lang' : lambda self, cr, uid, context : context['lang']`
                 }     
 ´´´
+~~Salut  ~~
