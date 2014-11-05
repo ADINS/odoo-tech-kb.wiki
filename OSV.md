@@ -1,6 +1,3 @@
-# Defaults
-***
-
 ´´´python
 _defaults = {
                 `'state': lambda *a:'draft',`
@@ -8,10 +5,9 @@ _defaults = {
                 `'letter_lang' : lambda self, cr, uid, context : context['lang']`
                 }     
 ´´´
-~~Salut  ~~
 
-
+***
+## Default date
+´´´python
 'sheetdate' : fields.date.context_today,
-"""python
-if x == 1 : 
-""" 
+´´´
