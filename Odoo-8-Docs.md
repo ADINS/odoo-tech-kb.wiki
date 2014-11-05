@@ -2,3 +2,5 @@
 
 
 [Odoo Docs](http://odoo-documents.readthedocs.org/en/latest/)
+
+[Odoo SlideShare](http://fr.slideshare.net/openobject/presentations)
