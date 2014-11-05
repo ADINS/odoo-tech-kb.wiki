@@ -1,4 +1,4 @@
-´´´python
+```python
 class stock_picking_type(osv.osv):
     _name = "stock.picking.type"
     _description = "The picking type determines the picking view"
