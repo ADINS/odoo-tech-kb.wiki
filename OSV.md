@@ -11,4 +11,4 @@ _defaults = {
 ~~Salut  ~~
 
 
-    'sheetdate' : fields.date.context_today,
+'sheetdate' : fields.date.context_today,
