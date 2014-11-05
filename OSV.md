@@ -12,3 +12,6 @@ _defaults = {
 
 
 'sheetdate' : fields.date.context_today,
+"""python
+if x == 1 : 
+""" 
