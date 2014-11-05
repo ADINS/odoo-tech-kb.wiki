@@ -4,10 +4,10 @@ _defaults = {
                 `'author_id': lambda self, cr, uid, context: uid,`
                 `'letter_lang' : lambda self, cr, uid, context : context['lang']`
                 }     
-´´´
+```
 
 ***
 ## Default date
-´´´python
+```python
 'sheetdate' : fields.date.context_today,
-´´´
+```
