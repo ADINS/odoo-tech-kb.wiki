@@ -4,9 +4,9 @@ The current workaround - for debug is :
 
 In /opernerp/__init__.py are these lines at start.
 
-´´´ṕython
+```python
 if sys.modules.get("gevent") is not None:
     evented = True
-´´´
+```
 
 Comment these lines and will work
