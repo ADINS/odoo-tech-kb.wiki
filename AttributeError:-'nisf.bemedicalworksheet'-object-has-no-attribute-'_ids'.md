@@ -1,4 +1,4 @@
-`
+```
 Traceback (most recent call last):
   File "/home/chanon/OPENERP/odoo-git/odoo/openerp/http.py", line 500, in _handle_exception
     return super(JsonRequest, self)._handle_exception(exception)
@@ -26,7 +26,7 @@ Traceback (most recent call last):
     return len(self._ids)
 AttributeError: 'nisf.bemedicalworksheet' object has no attribute '_ids'
 
-`
+```
 
 ***
 Problem was caused because the button had the same name as a field !
