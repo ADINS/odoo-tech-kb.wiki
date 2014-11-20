@@ -1,7 +1,6 @@
-´´´ File "/usr/local/lib/python2.7/dist-packages/PIL/Image.py", line 415, in _getdecoder
-    raise IOError("decoder %s not available" % decoder_name)
-IOError: decoder jpeg not available
-´´´
+`File "/usr/local/lib/python2.7/dist-packages/PIL/Image.py", line 415, in _getdecoder`
+    `raise IOError("decoder %s not available" % decoder_name)`
+`IOError: decoder jpeg not available`
 
 ***
 
