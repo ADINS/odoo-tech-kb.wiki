@@ -1,4 +1,4 @@
-´´´
+```
 [options]
 addons_path = /home/chanon/OPENERP/odoo-git/odoo/openerp/addons,/home/chanon/OPENERP/odoo-git/odoo/addons
 admin_passwd = admin
