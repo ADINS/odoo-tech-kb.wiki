@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/19518142/error-while-installing-modules-in-openerp-6-1
